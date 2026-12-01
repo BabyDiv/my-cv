@@ -93,7 +93,7 @@ export default function ProjectsContent() {
           </article>
         </li>
 
-        <li className="bg-[#EBA97D] p-[33px] rounded-[32px] min-w-[80%] snap-start">
+        <li className="bg-[#EBA97D] p-[33px] rounded-[32px] min-w-[80%] snap-end">
           <article className="projects__item">
             <h2 className="projects__title font-[400] text-center">
             CGM Export

@@ -13,9 +13,9 @@ body {
 @font-face {
   font-family: 'Freigeist';
   src: 
-    url('/fonts/freigeist-light.woff2') format('woff2'),
-    url('/fonts/freigeist-light.woff') format('woff'),
-    url('/fonts/freigeist-light.ttf') format('truetype');
+    url('/fonts/Freigeist-Light.woff2') format('woff2'),
+    url('/fonts/Freigeist-Light.woff') format('woff'),
+    url('/fonts/Freigeist-Light.ttf') format('truetype');
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -25,9 +25,9 @@ body {
 @font-face {
   font-family: 'Freigeist';
   src: 
-    url('/fonts/freigeist-medium.woff2') format('woff2'),
-    url('/fonts/freigeist-medium.woff') format('woff'),
-    url('/fonts/freigeist-medium.ttf') format('truetype');
+    url('/fonts/Freigeist-Medium.woff2') format('woff2'),
+    url('/fonts/Freigeist-Medium.woff') format('woff'),
+    url('/fonts/Freigeist-Medium.ttf') format('truetype');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -36,9 +36,9 @@ body {
 @font-face {
   font-family: 'Freigeist';
   src: 
-    url('/fonts/freigeist-bold.woff2') format('woff2'),
-    url('/fonts/freigeist-bold.woff') format('woff'),
-    url('/fonts/freigeist-bold.ttf') format('truetype');
+    url('/fonts/Freigeist-Bold.woff2') format('woff2'),
+    url('/fonts/Freigeist-Bold.woff') format('woff'),
+    url('/fonts/Freigeist-Bold.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -47,9 +47,9 @@ body {
 @font-face {
   font-family: 'Freigeist';
   src: 
-    url('/fonts/freigeist-blackitalic.woff2') format('woff2'),
-    url('/fonts/freigeist-blackitalic.woff') format('woff'),
-    url('/fonts/freigeist-blackitalic.ttf') format('truetype');
+    url('/fonts/Freigeist-BlackItalic.woff2') format('woff2'),
+    url('/fonts/Freigeist-BlackItalic.woff') format('woff'),
+    url('/fonts/Freigeist-BlackItalic.ttf') format('truetype');
   font-weight: 900;
   font-style: italic;
   font-display: swap;
