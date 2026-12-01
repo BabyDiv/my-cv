@@ -228,17 +228,24 @@ body {
   width: 100%;
   max-width: 100%;
   box-sizing: border-box;
-
-  @media (min-width: 1064px) {
-    overflow: visible;
-    justify-content: center;
-    scroll-snap-type: none;
-  }
+  overflow-x: auto;
+  overflow-y: hidden;
+  justify-content: flex-start;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
 
   li {
-    min-width: 0;
+    flex: 0 0 300px;
+    width: 300px;
+    min-width: 300px;
+    scroll-snap-align: start;
+  }
 
-    @media (min-width: 1064px) {
+  @media (min-width: 1280px) {
+    overflow-x: visible;
+    justify-content: center;
+
+    li {
       flex: 1 1 0;
       width: auto;
       min-width: 0;
