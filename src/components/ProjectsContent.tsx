@@ -46,195 +46,162 @@ export default function ProjectsContent() {
       </div>
       <ul className="projects__list flex flex-row text-[var(--color-font-primary)] pl-[0] list-none scrollbar-hide overflow-x-auto snap-x snap-mandatory gap-[20px]" ref={listRef}>
 
-        <li className="bg-[#7A90EF] p-[33px] rounded-[32px] min-w-[80%] snap-end">
-          <article className="projects__item">
-            <h2 className="projects__title font-[400] text-center">
-              Heatbit
-            </h2>
-            <p className="projects__text font-[300]">
-              I contributed to the website’s design and front-end development, working on its visual presentation, responsive layouts, and implementation across different devices.
-            </p>
-            <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
+        <li className="min-w-[80%] snap-end">
+          <a
+            href="https://heatbit.com/pages/heatbit-trio"
+            className="block h-full bg-[#7A90EF] p-[33px] rounded-[32px] text-white no-underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <article className="projects__item">
+              <h2 className="projects__title font-[400] text-center">
+                Heatbit
+              </h2>
 
-            <div className="flex flex-col justify-between items-start flex-wrap">
-              <div className="my-[18px] flex flex-row gap-[4px] flex-wrap">
-                <div
-                  className="rounded-[32px] py-[6px] px-[22px]"
-                  style={{
-                    backgroundColor: 'rgba(255, 255, 255, 0.5)',
-                  }}
-                >
-                  <span className="projects__tools text-[var(--color-font-primary)]">Figma</span>
+              <p className="projects__text font-[300]">
+                I contributed to the website’s design and front-end development, working on its visual presentation, responsive layouts, and implementation across different devices.
+              </p>
+
+              <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
+
+              <div className="flex flex-col items-start">
+                <div className="my-[18px] flex flex-row gap-[4px] flex-wrap">
+                  <div className="rounded-[32px] py-[6px] px-[22px]" style={{ backgroundColor: 'rgba(255, 255, 255, 0.5)' }}>
+                    <span className="projects__tools text-[var(--color-font-primary)]">Figma</span>
+                  </div>
+                  <div className="rounded-[32px] py-[6px] px-[22px]" style={{ backgroundColor: 'rgba(255, 255, 255, 0.5)' }}>
+                    <span className="projects__tools text-[var(--color-font-primary)]">Shopify</span>
+                  </div>
+                  <div className="rounded-[32px] py-[6px] px-[22px]" style={{ backgroundColor: 'rgba(255, 255, 255, 0.5)' }}>
+                    <span className="projects__tools text-[var(--color-font-primary)]">JS</span>
+                  </div>
                 </div>
-                <div
-                  className="rounded-[32px] py-[6px] px-[22px]"
-                  style={{
-                    backgroundColor: 'rgba(255, 255, 255, 0.5)',
-                  }}
-                >
-                  <span className="projects__tools text-[var(--color-font-primary)]">Shopify</span>
-                </div>
-                <div
-                  className="rounded-[32px] py-[6px] px-[22px]"
-                  style={{
-                    backgroundColor: 'rgba(255, 255, 255, 0.5)',
-                  }}
-                >
-                  <span className="projects__tools text-[var(--color-font-primary)]">JS</span>
-                </div>
-              </div>
-              <a href="https://heatbit.com/pages/heatbit-trio" className="pt-[2px]" rel="noopener noreferrer" target="_blank">
+
                 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M24.752 11.4675L7.32795 20.2222M24.752 11.4675L13.5325 7.75204M24.752 11.4675L21.0366 22.687" stroke="white" strokeWidth="2.7857" strokeLinecap="round" strokeLinejoin="round"/>
                 </svg>
-              </a>
-            </div>
-
-          </article>
+              </div>
+            </article>
+          </a>
         </li>
 
-        <li className="bg-[#EBA97D] p-[33px] rounded-[32px] min-w-[80%] snap-start">
-          <article className="projects__item">
-            <h2 className="projects__title font-[400] text-center">
-            CGM Export
-            </h2>
-            <p className="projects__text font-[300]">
-            In this project, I used a Figma template for design and implemented the frontend with React and Next.js. 
-            Styling was handled using CSS Modules. The site is responsive and optimized for performance.
-            </p>
-            <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
+        <li className="min-w-[80%] snap-start">
+          <a
+            href="https://cgmexport.kz/"
+            className="block h-full bg-[#EBA97D] p-[33px] rounded-[32px] text-white no-underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <article className="projects__item">
+              <h2 className="projects__title font-[400] text-center">
+                CGM Export
+              </h2>
 
-            <div className="flex flex-col justify-between items-start flex-wrap">
-              <div className="my-[18px] flex flex-row gap-[4px] flex-wrap">
-                <div
-                  className="rounded-[32px] py-[6px] px-[22px]"
-                  style={{
-                    backgroundColor: 'rgba(255, 255, 255, 0.5)',
-                  }}
-                >
-                  <span className="projects__tools text-[var(--color-font-primary)]">Figma</span>
+              <p className="projects__text font-[300]">
+                In this project, I used a Figma template for design and implemented the frontend with React and Next.js. Styling was handled using CSS Modules. The site is responsive and optimized for performance.
+              </p>
+
+              <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
+
+              <div className="flex flex-col items-start">
+                <div className="my-[18px] flex flex-row gap-[4px] flex-wrap">
+                  <div className="rounded-[32px] py-[6px] px-[22px]" style={{ backgroundColor: 'rgba(255, 255, 255, 0.5)' }}>
+                    <span className="projects__tools text-[var(--color-font-primary)]">Figma</span>
+                  </div>
+                  <div className="rounded-[32px] py-[6px] px-[22px]" style={{ backgroundColor: 'rgba(255, 255, 255, 0.5)' }}>
+                    <span className="projects__tools text-[var(--color-font-primary)]">React</span>
+                  </div>
+                  <div className="rounded-[32px] py-[6px] px-[22px]" style={{ backgroundColor: 'rgba(255, 255, 255, 0.5)' }}>
+                    <span className="projects__tools text-[var(--color-font-primary)]">Next.js</span>
+                  </div>
                 </div>
-                <div
-                  className="rounded-[32px] py-[6px] px-[22px]"
-                  style={{
-                    backgroundColor: 'rgba(255, 255, 255, 0.5)',
-                  }}
-                >
-                  <span className="projects__tools text-[var(--color-font-primary)]">React</span>
-                </div>
-                <div
-                  className="rounded-[32px] py-[6px] px-[22px]"
-                  style={{
-                    backgroundColor: 'rgba(255, 255, 255, 0.5)',
-                  }}
-                >
-                  <span className="projects__tools text-[var(--color-font-primary)]">Next.js</span>
-                </div>
-              </div>
-              <a href="https://cgmexport.kz/" className="pt-[2px]" rel="noopener noreferrer" target="_blank">
+
                 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M24.752 11.4675L7.32795 20.2222M24.752 11.4675L13.5325 7.75204M24.752 11.4675L21.0366 22.687" stroke="white" strokeWidth="2.7857" strokeLinecap="round" strokeLinejoin="round"/>
                 </svg>
-              </a>
-
-            </div>
-          </article>
+              </div>
+            </article>
+          </a>
         </li>
 
-        <li className="bg-[#7A90EF] p-[33px] rounded-[32px] min-w-[80%] snap-end">
-          <article className="projects__item">
-            <h2 className="projects__title font-[400] text-center">
-              MCQ
-            </h2>
-            <p className="projects__text font-[300]">
-            I was responsible for optimizing the website’s performance and accessibility across various devices to enhance the overall user experience and search engine visibility.
-            </p>
-            <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
+        <li className="min-w-[80%] snap-end">
+          <a
+            href="https://mcq.kz/"
+            className="block h-full bg-[#7A90EF] p-[33px] rounded-[32px] text-white no-underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <article className="projects__item">
+              <h2 className="projects__title font-[400] text-center">
+                MCQ
+              </h2>
 
-            <div className="flex flex-col justify-between items-start flex-wrap">
-              <div className="my-[18px] flex flex-row gap-[4px] flex-wrap">
-                <div
-                  className="rounded-[32px] py-[6px] px-[22px]"
-                  style={{
-                    backgroundColor: 'rgba(255, 255, 255, 0.5)',
-                  }}
-                >
-                  <span className="projects__tools text-[var(--color-font-primary)]">CEO</span>
+              <p className="projects__text font-[300]">
+                I was responsible for optimizing the website’s performance and accessibility across various devices to enhance the overall user experience and search engine visibility.
+              </p>
+
+              <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
+
+              <div className="flex flex-col items-start">
+                <div className="my-[18px] flex flex-row gap-[4px] flex-wrap">
+                  <div className="rounded-[32px] py-[6px] px-[22px]" style={{ backgroundColor: 'rgba(255, 255, 255, 0.5)' }}>
+                    <span className="projects__tools text-[var(--color-font-primary)]">CEO</span>
+                  </div>
+                  <div className="rounded-[32px] py-[6px] px-[22px]" style={{ backgroundColor: 'rgba(255, 255, 255, 0.5)' }}>
+                    <span className="projects__tools text-[var(--color-font-primary)]">JS</span>
+                  </div>
+                  <div className="rounded-[32px] py-[6px] px-[22px]" style={{ backgroundColor: 'rgba(255, 255, 255, 0.5)' }}>
+                    <span className="projects__tools text-[var(--color-font-primary)]">PHP</span>
+                  </div>
                 </div>
-                <div
-                  className="rounded-[32px] py-[6px] px-[22px]"
-                  style={{
-                    backgroundColor: 'rgba(255, 255, 255, 0.5)',
-                  }}
-                >
-                  <span className="projects__tools text-[var(--color-font-primary)]">JS</span>
-                </div>
-                <div
-                  className="rounded-[32px] py-[6px] px-[22px]"
-                  style={{
-                    backgroundColor: 'rgba(255, 255, 255, 0.5)',
-                  }}
-                >
-                  <span className="projects__tools text-[var(--color-font-primary)]">PHP</span>
-                </div>
-              </div>
-              <a href="https://mcq.kz/" className="pt-[2px]" rel="noopener noreferrer" target="_blank">
+
                 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M24.752 11.4675L7.32795 20.2222M24.752 11.4675L13.5325 7.75204M24.752 11.4675L21.0366 22.687" stroke="white" strokeWidth="2.7857" strokeLinecap="round" strokeLinejoin="round"/>
                 </svg>
-              </a>
-            </div>
-
-          </article>
+              </div>
+            </article>
+          </a>
         </li>
 
-        <li className="bg-[#7A90EF] p-[33px] rounded-[32px] min-w-[80%] snap-end">
-          <article className="projects__item">
-            <h2 className="projects__title font-[400] text-center">
-              Kamila Kim
-            </h2>
-            <p className="projects__text font-[300]">
-            I was responsible for the website design and front-end development, creating the visual concept and implementing the responsive layout using Next.js.
-            </p>
-            <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
+        <li className="min-w-[80%] snap-end">
+          <a
+            href="#"
+            className="block h-full bg-[#7A90EF] p-[33px] rounded-[32px] text-white no-underline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <article className="projects__item">
+              <h2 className="projects__title font-[400] text-center">
+                Kamila Kim
+              </h2>
 
-            <div className="flex flex-col justify-between items-start flex-wrap">
-              <div className="my-[18px] flex flex-row gap-[4px] flex-wrap">
-                <div
-                  className="rounded-[32px] py-[6px] px-[22px]"
-                  style={{
-                    backgroundColor: 'rgba(255, 255, 255, 0.5)',
-                  }}
-                >
-                  <span className="projects__tools text-[var(--color-font-primary)]">UI/UX</span>
+              <p className="projects__text font-[300]">
+                I was responsible for the website design and front-end development, creating the visual concept and implementing the responsive layout using Next.js.
+              </p>
+
+              <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
+
+              <div className="flex flex-col items-start">
+                <div className="my-[18px] flex flex-row gap-[4px] flex-wrap">
+                  <div className="rounded-[32px] py-[6px] px-[22px]" style={{ backgroundColor: 'rgba(255, 255, 255, 0.5)' }}>
+                    <span className="projects__tools text-[var(--color-font-primary)]">UI/UX</span>
+                  </div>
+                  <div className="rounded-[32px] py-[6px] px-[22px]" style={{ backgroundColor: 'rgba(255, 255, 255, 0.5)' }}>
+                    <span className="projects__tools text-[var(--color-font-primary)]">Figma</span>
+                  </div>
+                  <div className="rounded-[32px] py-[6px] px-[22px]" style={{ backgroundColor: 'rgba(255, 255, 255, 0.5)' }}>
+                    <span className="projects__tools text-[var(--color-font-primary)]">React</span>
+                  </div>
                 </div>
-                <div
-                  className="rounded-[32px] py-[6px] px-[22px]"
-                  style={{
-                    backgroundColor: 'rgba(255, 255, 255, 0.5)',
-                  }}
-                >
-                  <span className="projects__tools text-[var(--color-font-primary)]">Figma</span>
-                </div>
-                <div
-                  className="rounded-[32px] py-[6px] px-[22px]"
-                  style={{
-                    backgroundColor: 'rgba(255, 255, 255, 0.5)',
-                  }}
-                >
-                  <span className="projects__tools text-[var(--color-font-primary)]">React</span>
-                </div>
-              </div>
-              <a href="https://mcq.kz/" className="pt-[2px]" rel="noopener noreferrer" target="_blank">
+
                 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M24.752 11.4675L7.32795 20.2222M24.752 11.4675L13.5325 7.75204M24.752 11.4675L21.0366 22.687" stroke="white" strokeWidth="2.7857" strokeLinecap="round" strokeLinejoin="round"/>
                 </svg>
-              </a>
-            </div>
-
-          </article>
+              </div>
+            </article>
+          </a>
         </li>
-
+        
       </ul>
     </section>
   )
