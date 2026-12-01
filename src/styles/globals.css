@@ -232,7 +232,9 @@ body {
 
   li {
     @media (min-width: 1064px) {
-      min-width: 10%;
+      flex: 0 0 250px;
+      width: 250px;
+      min-width: 250px;
     }
   }
 }
