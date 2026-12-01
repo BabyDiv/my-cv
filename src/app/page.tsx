@@ -29,7 +29,7 @@ export default function Home() {
             <h1 className="sr-only">My CV - Frontend Developer</h1>
             <p className="uppercase text-[var(--color-font-primary)] font-[300] paragraph tracking-[-0.1em]">Hello,</p>
             <p className="uppercase text-[var(--color-font-primary)] font-[900] tracking-[-0.1em] paragraph">I&apos;<span className="italic">m</span> Inna |</p>
-            <p className="uppercase text-[var(--color-font-primary)] font-[400] tracking-[-0.1em] paragraph">Frontend -</p>
+            <p className="uppercase text-[var(--color-font-primary)] font-[400] tracking-[-0.1em] paragraph">Web Designer &</p>
             <p className="uppercase text-[var(--color-font-primary)] font-[400] tracking-[-0.1em] paragraph">Developer</p>
           </div>
           <div>
