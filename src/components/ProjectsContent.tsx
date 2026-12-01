@@ -207,7 +207,7 @@ export default function ProjectsContent() {
                     backgroundColor: 'rgba(255, 255, 255, 0.5)',
                   }}
                 >
-                  <span className="projects__tools text-[var(--color-font-primary)]">UI/UX Design</span>
+                  <span className="projects__tools text-[var(--color-font-primary)]">UI/UX</span>
                 </div>
                 <div
                   className="rounded-[32px] py-[6px] px-[22px]"
