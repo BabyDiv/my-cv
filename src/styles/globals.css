@@ -234,6 +234,18 @@ body {
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
 
+  @media (max-width: 460px) {
+    width: 100%;
+    gap: 16px;
+
+    li {
+      flex: 0 0 100%;
+      width: 100%;
+      min-width: 100%;
+      box-sizing: border-box;
+    }
+  }
+
   li {
     flex: 0 0 300px;
     width: 300px;
@@ -252,6 +264,7 @@ body {
     }
   }
 }
+
 
 .projects__text {
   font-size: 12px;
