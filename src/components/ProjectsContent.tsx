@@ -192,7 +192,7 @@ export default function ProjectsContent() {
         <li className="bg-[#7A90EF] p-[33px] rounded-[32px] min-w-[80%] snap-end">
           <article className="projects__item">
             <h2 className="projects__title font-[400] text-center">
-              Kamila Kim Studio
+              Kamila Kim
             </h2>
             <p className="projects__text font-[300]">
             I was responsible for the website design and front-end development, creating the visual concept and implementing the responsive layout using Next.js.
@@ -235,7 +235,7 @@ export default function ProjectsContent() {
 
           </article>
         </li>
-        
+
       </ul>
     </section>
   )

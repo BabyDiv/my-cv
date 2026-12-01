@@ -286,10 +286,6 @@ body {
 
 .projects__title {
   font-size: 32px;
-
-  @media (min-width: 768px) {
-    font-size: 42px;
-  }
 }
 
 .projects__buttons {
