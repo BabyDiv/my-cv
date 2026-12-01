@@ -56,7 +56,7 @@ export default function ProjectsContent() {
             </p>
             <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
 
-            <div className="flex flex-row justify-between items-center flex-wrap">
+            <div className="flex flex-col justify-between items-start flex-wrap">
               <div className="my-[18px] flex flex-row gap-[4px] flex-wrap">
                 <div
                   className="rounded-[32px] py-[6px] px-[22px]"
@@ -104,7 +104,7 @@ export default function ProjectsContent() {
             </p>
             <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
 
-            <div className="flex flex-row justify-between items-center flex-wrap">
+            <div className="flex flex-col justify-between items-start flex-wrap">
               <div className="my-[18px] flex flex-row gap-[4px] flex-wrap">
                 <div
                   className="rounded-[32px] py-[6px] px-[22px]"
@@ -151,7 +151,7 @@ export default function ProjectsContent() {
             </p>
             <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
 
-            <div className="flex flex-row justify-between items-center flex-wrap">
+            <div className="flex flex-col justify-between items-start flex-wrap">
               <div className="my-[18px] flex flex-row gap-[4px] flex-wrap">
                 <div
                   className="rounded-[32px] py-[6px] px-[22px]"
@@ -198,7 +198,7 @@ export default function ProjectsContent() {
             </p>
             <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
 
-            <div className="flex flex-row justify-between items-center flex-wrap">
+            <div className="flex flex-col justify-between items-start flex-wrap">
               <div className="my-[18px] flex flex-row gap-[4px] flex-wrap">
                 <div
                   className="rounded-[32px] py-[6px] px-[22px]"
