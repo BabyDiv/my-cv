@@ -100,7 +100,7 @@ export default function ProjectsContent() {
             </h2>
             <p className="projects__text font-[300]">
             In this project, I used a Figma template for design and implemented the frontend with React and Next.js. 
-            Styling was handled using CSS Modules. The site is responsive, optimized for performance, and follows modern web development practices.
+            Styling was handled using CSS Modules. The site is responsive and optimized for performance.
             </p>
             <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
 
@@ -148,7 +148,6 @@ export default function ProjectsContent() {
             </h2>
             <p className="projects__text font-[300]">
             I was responsible for optimizing the website’s performance and accessibility across various devices to enhance the overall user experience and search engine visibility.
-            Additionally, I implemented performance optimization techniques.
             </p>
             <div className="w-full h-[1px] bg-[var(--color-font-primary)]"></div>
 
@@ -223,7 +222,7 @@ export default function ProjectsContent() {
                     backgroundColor: 'rgba(255, 255, 255, 0.5)',
                   }}
                 >
-                  <span className="projects__tools text-[var(--color-font-primary)]">React.js</span>
+                  <span className="projects__tools text-[var(--color-font-primary)]">React</span>
                 </div>
               </div>
               <a href="https://mcq.kz/" className="pt-[2px]" rel="noopener noreferrer" target="_blank">
